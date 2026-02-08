@@ -1,0 +1,17 @@
+{"event_type": "fall_detected", "camera_id": "CAM_01", "person_id": "4", "confidence": 0.95, "timestamp": "2026-02-04T19:51:09.868686+00:00"}
+{"event_type": "fall_detected", "camera_id": "CAM_01", "person_id": "1", "confidence": 0.95, "timestamp": "2026-02-04T19:51:25.871505+00:00"}
+{"event_type": "fall_detected", "camera_id": "CAM_01", "person_id": "1", "confidence": 0.95, "timestamp": "2026-02-04T19:51:31.887725+00:00"}
+{"event_type": "fall_detected", "camera_id": "CAM_01", "person_id": "1", "confidence": 0.95, "timestamp": "2026-02-04T20:02:16.998384+00:00"}
+{"event_type": "fall_detected", "camera_id": "CAM_01", "person_id": "1", "confidence": 0.95, "timestamp": "2026-02-04T20:02:48.860653+00:00"}
+{"event_type": "fall_detected", "camera_id": "CAM_01", "person_id": "33", "confidence": 0.95, "timestamp": "2026-02-04T20:04:00.970176+00:00"}
+{"event_type": "fall_detected", "camera_id": "CAM_01", "person_id": "50", "confidence": 0.95, "timestamp": "2026-02-04T20:04:09.346408+00:00"}
+{"event_type": "fall_detected", "camera_id": "CAM_01", "person_id": "4", "confidence": 0.99, "video_time_sec": 7.958, "timestamp": "2026-02-07T15:56:25.784195+00:00"}
+{"event_type": "fall_detected", "camera_id": "CAM_01", "person_id": "1", "confidence": 0.99, "video_time_sec": 3.583, "timestamp": "2026-02-07T15:57:11.900552+00:00"}
+{"event_type": "fall_detected", "camera_id": "CAM_01", "person_id": "23", "confidence": 0.99, "video_time_sec": 3.583, "timestamp": "2026-02-07T15:59:02.718686+00:00"}
+{"event_type": "fall_detected", "camera_id": "CAM_01", "person_id": "1", "confidence": 0.99, "video_time_sec": 3.667, "timestamp": "2026-02-07T15:59:50.924239+00:00"}
+{"event_type": "fall_detected", "camera_id": "CAM_01", "person_id": "1", "confidence": 0.99, "video_time_sec": 3.917, "timestamp": "2026-02-07T16:00:29.030543+00:00"}
+{"event_type": "fall_detected", "camera_id": "CAM_01", "person_id": "1", "confidence": 0.99, "video_time_sec": 1.733, "timestamp": "2026-02-08T11:22:35.548279+00:00"}
+{"event_type": "fall_detected", "camera_id": "CAM_01", "person_id": "1", "confidence": 0.99, "video_time_sec": 5.433, "timestamp": "2026-02-08T11:23:18.746903+00:00"}
+{"event_type": "fall_detected", "camera_id": "CAM_01", "person_id": "1", "confidence": 0.99, "video_time_sec": 3.583, "timestamp": "2026-02-08T11:24:44.332684+00:00"}
+{"event_type": "fall_detected", "camera_id": "CAM_01", "person_id": "1", "confidence": 0.99, "video_time_sec": 3.667, "timestamp": "2026-02-08T11:25:27.502328+00:00"}
+{"event_type": "fall_detected", "camera_id": "CAM_01", "person_id": "1", "confidence": 0.99, "video_time_sec": 3.667, "timestamp": "2026-02-08T11:30:57.848654+00:00"}
